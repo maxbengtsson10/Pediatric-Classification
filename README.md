@@ -15,7 +15,7 @@
 - Protocol Name
 - Chemotherapy Agents
 
-## Generate Segmentation Masks using the following github repository: https://github.com/NUBagciLab/Pediatric-Brain-Tumor-Segmentation-Model
+## Generate Segmentation Masks using the repository from the paper: M. Bengtsson et al., "A New Logic For Pediatric Brain Tumor Segmentation"
 
 ## Generate the torch dataset
 Run torchDataset.py where the data is stored in the data/images/nifty folder in subdirectories for each subject. The output will be stored as a data/images/torch/test.pth file. Run this on your test set which will be used for inference. The requires a subject_labels.csv file which contains the subject ID and the label of the subject. an example is provided in the data/subject_labels_example.csv file. The nifty folder should have the following structure: subdirectories (ID of paitent) -> files subfolder name + _0000.nii.gz, subfolder name + _0001.nii.gz, subfolder name + _0002.nii.gz, subfolder name + _0003.nii.gz for FLAIR, T1, T1CE, T2 and subfolder name + .nii.gz for the segmentation mask.
